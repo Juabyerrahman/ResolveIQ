@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Backup archives
+*.zip
+
+# Generated dataset artifacts (rebuilt locally by main.py)
+dataset/raw/*.csv
+dataset/processed/*
+!dataset/processed/.gitkeep
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
