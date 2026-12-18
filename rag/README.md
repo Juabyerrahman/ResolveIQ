@@ -25,7 +25,7 @@ Data preprocessing, document transformation, text chunking, and embedding genera
 
 ## Run
 
-Place input `.csv` files in `dataset/incoming/` (already includes `support_dataset_annotated.csv`) and run:
+Place input `.csv` files in `dataset/incoming/`  and run:
 
 ```bash
 python main.py
